@@ -1,0 +1,16 @@
+{
+  "name": "task5-movie-search-api",
+  "version": "1.0.0",
+  "description": "Simple Movie Search API - Task 5",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": ["express", "movie", "search", "api"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
